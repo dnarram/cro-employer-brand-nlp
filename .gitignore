@@ -1,0 +1,42 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+cache/
+_tmp_run.ipynb
+
+# Data is never committed: the reviews parquet comes from the course and from Kaggle (see README)
+*.parquet
+data/
+
+# Validation sheets that contain several hundred verbatim review phrases: kept locally, not redistributed
+reports/phase2_no_content_validation.csv
+reports/phase3_category_validation.csv
+reports/phase3_topics_review.csv
+
+# Course materials, presentation template, class transcripts, the video script and working folders.
+# They live outside this repository; these patterns stop them from being committed if a copy ever lands here.
+*.pptx
+*.xlsx
+*.docx
+*guion*
+*Guion*
+explicacion*
+exposicion*
+Caso_Practico*
+Glassdoor_ejemplo*
+lista_con_sector*
+INSTRUCCIONES*
+REVISION*
+informe_para_leer*
+ManualIdentidadMarca*
+/brand/
+/fase_8/
+/antes_de_fase_8/
+ML Evolve/
+ML2 Evolve/
+# The only PDF in the repository is the slide deck
+*.pdf
+!slides/marca-empleadora-iqvia-vs-cro.pdf
