@@ -106,7 +106,7 @@ This is an academic exercise based on public Glassdoor reviews dated 27 July 201
 
 ## Licence
 
-Code: [MIT](LICENSE). The DNR logo and the files under `assets/brand/` are the personal brand of David Naranjo Ramírez and are not covered by the MIT licence.
+Code: [MIT](LICENSE). The DNR logo and the files under `assets/brand/` are the personal brand of David Naranjo Ramírez and are not covered by the MIT licence; see [NOTICE](NOTICE.md).
 
 ---
 
