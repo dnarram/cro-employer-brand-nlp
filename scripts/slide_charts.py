@@ -202,7 +202,7 @@ STYLE = {"Área de mejora": (COPPER, "s", True), "Riesgo de salida": (COPPER, "D
 PLACE = {"Compensación y beneficios": (-18, 0, "right"), "Dirección y liderazgo": (18, 14, "left"),
          "Cultura, ambiente y compañeros": (-18, 0, "right"), "Carrera, formación y desarrollo": (18, 0, "left"),
          "Estabilidad, fusiones y rotación": (-18, 0, "right"), "Organización, procesos y herramientas": (18, 0, "left"),
-         "Conciliación y carga de trabajo": (18, 0, "left"), "Trabajo, clientes y sector": (6, -30, "left")}
+         "Conciliación y carga de trabajo": (18, 0, "left"), "Trabajo, clientes y sector": (0, -32, "center")}
 fig, ax = plt.subplots(figsize=(9.4, 5.3))  # placed narrower on the slide than the other charts
 ax.axhline(0, color=INK, lw=1.5, zorder=1)
 for cat, r in p.iterrows():
