@@ -15,7 +15,14 @@ An NLP diagnosis built on Glassdoor reviews: transformer sentiment as a quality 
 | **Data** | 15,261 Glassdoor reviews of the five firms, 27 July 2018 to 16 June 2023; 8,994 in the NLP sample |
 | **Stack** | Python, pandas, Hugging Face Transformers (DistilBERT), sentence-transformers, BERTopic (UMAP + HDBSCAN), matplotlib |
 
-> The notebook and the slides are in **Spanish**: they are the academic deliverables of the course. This README summarises the work in English.
+> The notebook and the slides are in **Spanish**: they are the academic deliverables of the course. This README summarises the work in English. **[Versión en español → README_es.md](README_es.md)**
+
+## Deliverables
+
+| File | What it is |
+|---|---|
+| [`employer_brand_iqvia_vs_cros.ipynb`](employer_brand_iqvia_vs_cros.ipynb) | The single executed notebook: data audit, EDA, sentiment quality check, topics and categories, comparison with peers, current vs. former employees, prioritisation, recommendations and conclusions. It opens with how to run it and how to read it. |
+| [`slides/marca-empleadora-iqvia-vs-cro.pdf`](slides/marca-empleadora-iqvia-vs-cro.pdf) | The 10-slide presentation, viewable in the browser. |
 
 ## Findings
 
@@ -87,6 +94,8 @@ The reviews are **not** in this repository. The course provided `glassdoor_revie
 **Locally (CPU is enough)**
 
 ```bash
+git clone https://github.com/dnarram/cro-employer-brand-nlp.git
+cd cro-employer-brand-nlp
 python3.11 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 # place glassdoor_reviews_hr.parquet next to the notebook or one folder above it
